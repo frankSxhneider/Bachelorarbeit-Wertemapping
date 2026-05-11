@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this repository, please cite the accompanying Bachelor thesis."
+title: "Prototypische Entwicklung einer zweistufigen Pipeline für kontextsensitives Wertemapping mit Kandidatengenerierung und ML-basiertem Re-Ranking"
+authors:
+  - family-names: "Schneider"
+    given-names: "Frank"
+type: software
+date-released: 2026-05-11
+repository-code: "https://github.com/frankSxhneider/Bachelorarbeit-Wertemapping"

@@ -1,0 +1,69 @@
+Software sources and third-party libraries referenced by this repository.
+Format: [n] description, URL, accessed-on, license, license-URL.
+
+Own source code:
+The implementation files in this repository were derived from the author's prototype
+workspace for the Bachelor thesis and were curated for academic submission.
+
+No third-party source files are copied into this repository. The prototype builds on
+the following frameworks and libraries:
+
+[1] FastAPI, Python web framework used for the API layer.
+https://github.com/fastapi/fastapi
+accessed on 11.05.2026
+MIT
+https://github.com/fastapi/fastapi/blob/master/LICENSE
+
+[2] React, JavaScript UI library used for the expert-facing interaction layer.
+https://github.com/facebook/react
+accessed on 11.05.2026
+MIT
+https://github.com/facebook/react/blob/main/LICENSE
+
+[3] Redux Toolkit, state-management library used in the React interface.
+https://github.com/reduxjs/redux-toolkit
+accessed on 11.05.2026
+MIT
+https://github.com/reduxjs/redux-toolkit/blob/master/LICENSE
+
+[4] Material UI, React component library used for the prototype UI.
+https://github.com/mui/material-ui
+accessed on 11.05.2026
+MIT
+https://github.com/mui/material-ui/blob/master/LICENSE
+
+[5] Apache Spark MLlib, used in Microsoft Fabric notebooks for GBT model training.
+https://spark.apache.org/mllib/
+accessed on 11.05.2026
+Apache 2.0
+https://github.com/apache/spark/blob/master/LICENSE
+
+[6] MLflow, used for model tracking and model artefact management.
+https://github.com/mlflow/mlflow
+accessed on 11.05.2026
+Apache 2.0
+https://github.com/mlflow/mlflow/blob/master/LICENSE.txt
+
+[7] OpenAI Python SDK, used for OpenAI-compatible chat-completion calls.
+https://github.com/openai/openai-python
+accessed on 11.05.2026
+Apache 2.0
+https://github.com/openai/openai-python/blob/main/LICENSE
+
+[8] Google GenAI SDK, used for embedding requests in the prototype.
+https://github.com/googleapis/python-genai
+accessed on 11.05.2026
+Apache 2.0
+https://github.com/googleapis/python-genai/blob/main/LICENSE
+
+[9] Microsoft Azure SDK for Python, used for service-principal based Fabric and OneLake access.
+https://github.com/Azure/azure-sdk-for-python
+accessed on 11.05.2026
+MIT
+https://github.com/Azure/azure-sdk-for-python/blob/main/LICENSE
+
+[10] pandas, used for tabular feature engineering and feedback export preparation.
+https://github.com/pandas-dev/pandas
+accessed on 11.05.2026
+BSD 3-Clause
+https://github.com/pandas-dev/pandas/blob/main/LICENSE
